@@ -24,3 +24,7 @@ python -m http.server 8000
 ## Deploy
 
 Pushing to the `main` branch of the `Gopal090.github.io` repository publishes the site through GitHub Pages.
+
+## Author
+
+**Gopal Kaushik**: [GitHub](https://github.com/Gopal090) | [LinkedIn](https://www.linkedin.com/in/gopal-kaushik-36b89a26b/) | [Portfolio](https://gopal090.github.io)
